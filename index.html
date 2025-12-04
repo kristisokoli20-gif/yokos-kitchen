@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Yoko's Kitchen</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+
+body {
+  margin:0;
+  font-family:"Georgia", serif;
+  background: url('background.jpg');
+  background-size:cover;
+  display:flex;
+  justify-content:center;
+  padding:40px 0;
+}
+
+.wrap{
+  width:900px;
+  background:#f5f5f5;
+  box-shadow:0 4px 18px rgba(0,0,0,0.4);
+}
+
+header{
+  background:#888;
+  padding:20px;
+  display:flex;
+  align-items:center;
+  gap:15px;
+}
+
+header img{
+  width:60px;
+  height:60px;
+  border-radius:8px;
+}
+
+header h1{
+  margin:0;
+  font-size:26px;
+  color:white;
+  letter-spacing:1px;
+}
+
+header p{
+  margin:0;
+  font-size:12px;
+  color:#f0f0f0;
+  text-transform:uppercase;
+}
+
+.nav{
+  margin-left:auto;
+}
+
+.nav a{
+  color:white;
+  margin-left:15px;
+  text-decoration:none;
+  font-size:16px;
+}
+
+.nav a:hover{
+  text-decoration:underline;
+
+}
+
+.content{
+  display:flex;
+  gap:25px;
+  padding:25px;
+}
+
+.main{
+  width:65%;
+}
+
+article{
+  background:white;
+  border:1px solid #ddd;
+  margin-bottom:20px;
+  padding:15px;
+}
+
+.thumb img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+
+.lead{
+  font-style:italic;
+  color:#777;
+}
+
+.sidebar{
+  width:30%;
+}
+
+.card{
+  background:white;
+  border:1px solid #ddd;
+  padding:15px;
+  margin-bottom:20px;
+}
+
+.card h3{
+  margin-top:0;
+  color:#a23a3a;
+  font-size:18px;
+}
+
+.card ul{
+  padding-left:18px;
+}
+
+.card ul li{
+  margin-bottom:6px;
+}
+
+.card a{
+  color:#a23a3a;
+  text-decoration:underline;
+}
+
+footer{
+  padding:12px;
+  background:#e8e8e8;
+  text-align:left;
+  font-size:12px;
+  border-top:1px solid #ccc;
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+      <img src="logo.png" alt="logo">
+      <div>
+        <h1>Yoko's Kitchen</h1>
+        <p>Japanese Cooking Classes</p>
+      </div>
+
+      <div class="nav">
+        <a href="#">home</a>
+        <a href="#">classes</a>
+        <a href="#">catering</a>
+        <a href="#">about</a>
+        <a href="#">contact</a>
+      </div>
+  </header>
+  <div class="content">
+      <section class="main">
+        <article>
+          <div class="thumb">
+            <img src="image1.jpg" alt="">
+          </div>
+          <h2>Japanese Vegetarian</h2>
+          <p class="lead">Five week course in London</p>
+          <p><small>A five week introduction to traditional Japanese vegetarian meals, teaching you a selection of rice and noodle dishes.</small></p>
+        </article>
+        <article>
+          <div class="thumb">
+            <img src="image2.jpg" alt="">
+          </div>
+          <h2>Sauces Masterclass</h2>
+          <p class="lead">One day workshop</p>
+          <p><small>An intensive one-day course looking at how to create the most delicious sauces for use in a range of Japanese cookery.</small></p>
+        </article>
+
+      </section>
+      <aside class="sidebar">
+
+        <section class="card">
+          <h3>Popular Recipes</h3>
+          <ul>
+            <li><a href="#">Yakitori (grilled chicken)</a></li>
+            <li><a href="#">Tatsutaage (minced chicken patties)</a></li>
+            <li><a href="#">Okonomiyaki (savory pancakes)</a></li>
+            <li><a href="#">Mizutaki (chicken stew)</a></li>
+          </ul>
+        </section>
+
+        <section class="card">
+          <h3>Contact</h3>
+          <p>Yoko's Kitchen<br>
+          27 Redchurch Street<br>
+          Shoreditch<br>
+          London E2 7DP</p>
+        </section>
+
+      </aside>
+
+  </div>
+  <footer>
+    © 2014 Yoko's Kitchen
+  </footer>
+
+</div>
+
+</body>
+</html>
